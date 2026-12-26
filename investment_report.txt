@@ -1,0 +1,59 @@
+====================================
+       RISK AND RETURN ANALYZER      
+====================================
+
+1. ASSET PERFORMANCE
+------------------------------------
+Global Equity Average Return: 0.88%
+Government Bond Average Return: 0.23%
+Gold Average Return: 0.68%
+
+2. INDIVIDUAL ASSET RISK
+------------------------------------
+Global Equity Standard Deviation: 2.53%
+Government Bond Standard Deviation: 0.27%
+Gold Standard Deviation: 1.22%
+
+3. PORTFOLIO ALLOCATION
+------------------------------------
+Global Equity: 50%
+Government Bond: 30%
+Gold: 20%
+Total Allocation: 100%
+
+4. PORTFOLIO ANALYSIS
+------------------------------------
+Expected Monthly Return: 0.65%
+Portfolio Standard Deviation: 1.35%
+Portfolio Risk: Low Risk
+
+5. COVARIANCE ANALYSIS
+------------------------------------
+Equity-Bond: 0.5428
+Equity-Gold: 0.0149
+Bond-Gold: -0.0356
+
+6. INVESTMENT PROJECTIONS
+------------------------------------
+Initial Investment: Rp 100000000.00
+Assumed Monthly Return: 0.6472%
+
+1 Years:
+Future Value: Rp 108049200.78
+Profit: Rp 8049200.78
+
+3 Years:
+Future Value: Rp 126143441.81
+Profit: Rp 26143441.81
+
+5 Years:
+Future Value: Rp 147267798.35
+Profit: Rp 47267798.35
+
+10 Years:
+Future Value: Rp 216878044.29
+Profit: Rp 116878044.29
+
+====================================
+             END OF REPORT          
+====================================
